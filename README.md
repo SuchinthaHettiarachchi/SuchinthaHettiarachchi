@@ -50,5 +50,3 @@
 </div>
 
 <p align="center"><sub>Suchintha Hettiarachchi</sub></p>
-
-<p align="center"><sub>Suchintha Hettiarachchi</sub></p>
