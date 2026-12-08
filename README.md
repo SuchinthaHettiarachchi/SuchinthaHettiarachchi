@@ -3,11 +3,11 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><✏️ Hi, I'm Suchintha Hettiarachchi 👋
+- 💡 <em><em>✏️ Hi, I'm Suchintha Hettiarachchi 👋
 
 I'm an IT undergraduate at SLIIT, passionate about full-stack development and software engineering. I enjoy building web applications, developing REST APIs, and exploring emerging technologies.
 Currently focused on building real-world projects, exploring AI, and continuously improving my development skills.
-Always learning, building, and innovating. 🚀</em>
+Always learning, building, and innovating. 🚀</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
